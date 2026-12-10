@@ -1,6 +1,6 @@
 # AI scam – fraudulent online stores
 
-## 1.	What is the scam? 
+## What is the scam? 
 Fraudulent online stores that disguise themselves as genuine stores have been on the rise worldwide and in Denmark. The number of fraudulent online store reports to e-mærket (a Danish non-profit organisation focused on certifying online websites and protecting both consumers and businesses from internet fraud) increased by 50% from 2022 to 2023. The scam works by tricking the consumer into believing they are purchasing from a genuine website, either mimicking an existing brand or creating a believable online store and the story behind it. A good example is the fake online shop “MeyerKøbenhavn”, a supposed clothes and fashion store with a 20-year history of producing expensive high-quality products by sisters Else and Grethe in Copenhagen. The website looks professionally made, with AI images of the two sisters and a description of the story behind the store. The store, however, simply resells cheap products from China at a marked-up price, and the story is made-up. The domain is actually registered through a Dutch company and neither the company name or the CVR number (a 8-digit identification number assigned to registered businesses in Denmark and Greenland). The site lets you pay through MobilePay as well, increasing its perceived legitimacy.
 
 ## Who and what is involved?
