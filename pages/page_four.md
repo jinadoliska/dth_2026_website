@@ -1,5 +1,5 @@
 # The Digital Technologies Used in an Average Day of My Life.
-Digital technology is an integral part of daily life. In this assignment I will describe and analyse some digital technologies I relied on a random and ordinary day of my life.
+Digital technology is an integral part of daily life. In this assignment I will describe and analyse some digital technologies I used on a random and ordinary day of my life.
 ## List of technologies
 I started my day with scrolling on social media, for which I needed internet access. Then I used the bus to commute to university, which relies on an existing bank account (I most often use Revolut). For the university I needed to log into my university account for which I need Microsoft authenticator. Later, I needed MitID to confirm login for my Danish classes online.
 1.	Wi-Fi login:
