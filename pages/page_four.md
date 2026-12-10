@@ -71,7 +71,7 @@ While D2L started as a project by Johne Baker without outside equity, it later r
 Revolut was founded in 2015 by Nikolay Storonsky and Vladyslav Yatsenko to allow travellers to spend in over 90 currencies at the best exchange rate (Meyer, 2016).
 
 **Where does it run?**
-The company has headquarters in the United Kingdom, with the data flowing between the EU and UK under UK GDPR. For an account based in Denmark, or anywhere else in the EEA, the legal contract and primary data controller is Revolut Bank UAB, incorporated in Lithuania. Under EU GDPR, the lead cross-border privacy regulator is the Lithuanian State Data Protection Inspectorate, alongside financial oversight from the Bank of Lithuania and the European Central Bank. Its core app infrastructure and databases are run on Google Cloud Platform, with Google being a U.S. based company (Revolut privacy policy, n.d.).
+The company has headquarters in the United Kingdom, with the data flowing between the EU and UK under UK GDPR. For an account based in Denmark, or anywhere else in the EEA, the legal contract and primary data controller is Revolut Bank UAB, incorporated in Lithuania. Under EU GDPR, the lead cross-border privacy regulator is the Lithuanian State Data Protection Inspectorate, alongside financial oversight from the Bank of Lithuania and the European Central Bank. Its core app infrastructure and databases are run on Google Cloud Platform, with Google being a U.S. based company (Revolut privacy policy, 2026).
 
 **Who paid for it?**
 The company was initially backed by co-founder Nikolay Storonsky, later being backed by venture capital and institutional growth equity and receiving over $1.7 billion in investments (Tracxn, n.d.).
