@@ -27,16 +27,16 @@ Imposed on me by the Danish government, I need it to access healthcare and onlin
 
 ## How bad would it be if they stopped working?
 I ranked the ten listed digital technologies in order of how necessary they are and how much of an impact it would leave if I lost access to them, from least impactful to most.
-10. I would be least impacted by losing access to Reddit. It is not particularly important or useful to me in any way.
-9. After that would be Instagram for the same reasons, except I use it more often. 
-8. After that is Rejsekort, since I don’t have to use the bus and even then, there are alternative applications for the Danish public transport system.
-7. Then is Revolut, and I put it so low because I also have two other bank accounts which I can use.
-6. Microsoft Authenticator, I believe there are alternative ways to use two-factor authentication by the university.
-5. Mitstudie: losing it would mean losing access to my university timetable, some information and convenient access to other university applications, but it is mostly only necessary to check course registration.
-4. WhatsApp: I use it for virtually all of my communication with friends and other people; it is necessary for my personal life and my academic and volunteering life as well. Without it, I would be unable to contact a vast majority of people I know in Denmark and would be unable to receive important information from certain group chats as well.
-3. Brightspace: it is more necessary than Mitstudie, as you can technically avoid most uses of Mitstudie, whereas Brightspace is where virtually all the actual work I need to do for my university is located. Without it, I cannot participate in my course.
-2. MitID: it is completely necessary for life in Denmark, I need it to be registered as a person and student here, to access healthcare, to access civil services, have a Danish bank account, as well as other miscellaneous services.
-1. Wi-Fi login: without access to wi-fi and being able to log into it, all of the previously mentioned technologies (and more) would be completely inaccessible to me as it is a necessity for any technology that is online. I could use an ethernet cable for my laptop, but I am counting this under the same category.
+1. I would be least impacted by losing access to Reddit. It is not particularly important or useful to me in any way.
+2. After that would be Instagram for the same reasons, except I use it more often. 
+3. After that is Rejsekort, since I don’t have to use the bus and even then, there are alternative applications for the Danish public transport system.
+4. Then is Revolut, and I put it so low because I also have two other bank accounts which I can use.
+5. Microsoft Authenticator, I believe there are alternative ways to use two-factor authentication by the university.
+6. Mitstudie: losing it would mean losing access to my university timetable, some information and convenient access to other university applications, but it is mostly only necessary to check course registration.
+7. WhatsApp: I use it for virtually all of my communication with friends and other people; it is necessary for my personal life and my academic and volunteering life as well. Without it, I would be unable to contact a vast majority of people I know in Denmark and would be unable to receive important information from certain group chats as well.
+8. Brightspace: it is more necessary than Mitstudie, as you can technically avoid most uses of Mitstudie, whereas Brightspace is where virtually all the actual work I need to do for my university is located. Without it, I cannot participate in my course.
+9. MitID: it is completely necessary for life in Denmark, I need it to be registered as a person and student here, to access healthcare, to access civil services, have a Danish bank account, as well as other miscellaneous services.
+10. Wi-Fi login: without access to wi-fi and being able to log into it, all of the previously mentioned technologies (and more) would be completely inaccessible to me as it is a necessity for any technology that is online. I could use an ethernet cable for my laptop, but I am counting this under the same category.
 
 
 ### Reflection on technology
