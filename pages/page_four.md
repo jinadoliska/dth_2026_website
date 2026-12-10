@@ -3,24 +3,34 @@ Digital technology is an integral part of daily life. In this assignment I will 
 ## List of technologies
 I started my day with scrolling on social media, for which I needed internet access. Then I used the bus to commute to university, which relies on an existing bank account (I most often use Revolut). For the university I needed to log into my university account for which I need Microsoft authenticator. Later, I needed MitID to confirm login for my Danish classes online.
 1.	Wi-Fi login
+
 Imposed; modern life is almost impossible without internet access. Imposed by the digitalised modern world.
 2.	Instagram
+
 I chose to make an account and use it.
 3.	WhatsApp
+
 Partially chosen, partially imposed. I needed to communicate with people that were already using it, but I decided to make an account and use it.
 4.	Reddit
+
 I chose to make an account and use it.
 5.	Rejsekort
+
 I chose to use the bus when I could have walked to university, it was more convenient to use the bus due to the weather.
 6.	Revolut
+
 While I chose to use Revolut as my banking app, banking apps are necessary for daily life. 
 7.	Mitstudie
+
 Imposed on me by Aarhus University; it is necessary to use in order to pass the degree. I chose to study a master’s degree programme at the university, however.
 8.	Brightspace
+
 Imposed on me by Aarhus University; it is necessary to use in order to pass the degree.
 9.	Microsoft Authenticator
+
 Imposed on me by the university, it is necessary to access my university account, which is necessary for my studies.
 10.	MitID
+
 Imposed on me by the Danish government, I need it to access healthcare and online services.
 
 
