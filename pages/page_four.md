@@ -47,34 +47,34 @@ In the next section, I will go over three of the ten digital technologies in mor
 ## Three digital technologies in more detail
 ### Rejsekort, a chosen technology
 Who designed it? 
-Collaboratively created by DSB, HUR – The Greater Copenhagen Authority (now Movia), various bus agencies across Denmark and Ørestadsselskabet - Ørestad Development Corporation (now dissolved and its activities split into Metroselskabet and Arealudviklingsselskabet), through a company called Rejsekort A/S. 
+Collaboratively created by DSB, HUR – The Greater Copenhagen Authority (now Movia), various bus agencies across Denmark and Ørestadsselskabet - Ørestad Development Corporation (now dissolved and its activities split into Metroselskabet and Arealudviklingsselskabet), through a company called Rejsekort A/S (Danmarks Nationalleksikon, n.d.). 
 
 **Where does it run?**
 
-Rejsekort operates primarily under the jurisdiction of Denmark. Danish law governs the operation of the ticketing system, fare collection, and the management of customer accounts and travel data. As it handles personal data of its users, it must be compliant with GDPR. It stores data on servers located within the EU, but it has suppliers based outside the EU, in Switzerland and the USA. The supplier in the USA is affiliated with the EU-U.S. Data Privacy Framework.
+Rejsekort operates primarily under the jurisdiction of Denmark. Danish law governs the operation of the ticketing system, fare collection, and the management of customer accounts and travel data. As it handles personal data of its users, it must be compliant with GDPR. It stores data on servers located within the EU, but it has suppliers based outside the EU, in Switzerland and the USA. The supplier in the USA is affiliated with the EU-U.S. Data Privacy Framework (Rejsekort privacy policy, 2026).
 
 **Who paid for it?**
-Rejsekort is funded by Danish public transit companies and taxpayers, operating through the publicly owned company Rejsekort & Rejseplan A/S. The project was financed through investments from the publicly owned transport authorities and companies that make up Rejsekort A/S. I couldn’t find a detailed plan or breakdown of the investment history that went into funding the application.
+Rejsekort is funded by Danish public transit companies and taxpayers, operating through the publicly owned company Rejsekort & Rejseplan A/S. The project was financed through investments from the publicly owned transport authorities and companies that make up Rejsekort A/S (Rejsekort, n.d.). I couldn’t find a detailed plan or breakdown of the investment history that went into funding the application.
 
 ### Brightspace, an imposed technology
 **Who designed it?**
-Brightspace was developed by D2L (Desire2Learn), a Canada-based global software company, which itself was founded in 1999 by president and CEO, John Baker.
+Brightspace was developed by D2L (Desire2Learn), a Canada-based global software company, which itself was founded in 1999 by president and CEO, John Baker (D2L, n.d.).
 
 **Where does it run?**
-D2L utilizes Amazon Web Services (AWS) for its EU operations. For European institutions, core customer data is stored and processed on AWS servers located in the European Union (specifically the Republic of Ireland). D2L is a Canadian company, so it is subject to Canadian law, it also has subsidiaries in United States, Canada, Mexico, Australia, Republic of Ireland, Singapore and India, and many other sub-processors like Microsoft Azure to connect Microsoft accounts to the service.
+D2L utilizes Amazon Web Services (AWS) for its EU operations. For European institutions, core customer data is stored and processed on AWS servers located in the European Union (specifically the Republic of Ireland). D2L is a Canadian company, so it is subject to Canadian law, it also has subsidiaries in United States, Canada, Mexico, Australia, Republic of Ireland, Singapore and India, and many other sub-processors like Microsoft Azure to connect Microsoft accounts to the service (D2L, n.d.).
 
 **Who paid for it?**
-While D2L started as a project by Johne Baker without outside equity, it later received financial contributions. In 2012 D2L raised $80M in Series A funding, and later $85M in 2014. In 2021, the company went public on the Toronto stock exchange, with John Baker maintaining a 90% vote share.
+While D2L started as a project by Johne Baker without outside equity, it later received financial contributions. In 2012 D2L raised $80M in Series A funding, and later $85M in 2014. In 2021, the company went public on the Toronto stock exchange, with John Baker maintaining a 90% vote share (Seedtable, n.d.).
 
 ### Revolut, a chosen technology
 **Who designed it?**
-Revolut was founded in 2015 by Nikolay Storonsky and Vladyslav Yatsenko to allow travellers to spend in over 90 currencies at the best exchange rate.
+Revolut was founded in 2015 by Nikolay Storonsky and Vladyslav Yatsenko to allow travellers to spend in over 90 currencies at the best exchange rate (Meyer, 2016).
 
 **Where does it run?**
-The company has headquarters in the United Kingdom, with the data flowing between the EU and UK under UK GDPR. For an account based in Denmark, or anywhere else in the EEA, the legal contract and primary data controller is Revolut Bank UAB, incorporated in Lithuania. Under EU GDPR, the lead cross-border privacy regulator is the Lithuanian State Data Protection Inspectorate, alongside financial oversight from the Bank of Lithuania and the European Central Bank. Its core app infrastructure and databases are run on Google Cloud Platform, with Google being a U.S. based company.
+The company has headquarters in the United Kingdom, with the data flowing between the EU and UK under UK GDPR. For an account based in Denmark, or anywhere else in the EEA, the legal contract and primary data controller is Revolut Bank UAB, incorporated in Lithuania. Under EU GDPR, the lead cross-border privacy regulator is the Lithuanian State Data Protection Inspectorate, alongside financial oversight from the Bank of Lithuania and the European Central Bank. Its core app infrastructure and databases are run on Google Cloud Platform, with Google being a U.S. based company (Revolut privacy policy, n.d.).
 
 **Who paid for it?**
-The company was initially backed by co-founder Nikolay Storonsky, later being backed by venture capital and institutional growth equity and receiving over $1.7 billion in investments.
+The company was initially backed by co-founder Nikolay Storonsky, later being backed by venture capital and institutional growth equity and receiving over $1.7 billion in investments (Tracxn, n.d.).
 
 ## Reflection
 This assignment made me realize how much technology influences my everyday life, often in ways I do not normally think about. Before doing this research, I mainly considered technologies such as Rejsekort, Brightspace, and Revolut as simple tools that helped me travel, study, or manage money. Looking deeper into who designed them, where they run, and who paid for them showed me that these technologies are connected to complex networks of organizations, governments, laws, and financial interests.

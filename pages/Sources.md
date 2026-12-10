@@ -48,7 +48,8 @@ https://www.d2l.com/legal/gdpr/ accessed on 10/12/2026
 
 https://www.d2l.com/legal/privacy-notice/ accessed on 10/12/2026
 
-https://www.d2l.com/wp-content/uploads/2026/02/Customer-Sub-processor-List-Template-V1.2-February-2026-Updates-1.pdf accessed on 10/12/2026
+https://www.d2l.com/wp-content/uploads/2026/02/Customer-Sub-processor-List-Template-V1.2-February-2026-Updates-1.pdf
+accessed on 10/12/2026
 
 https://www.d2l.com/en-eu/blog/my-reflection-on-investing-in-the-future-growth-of-desire2learn/ accessed on 10/12/2026
 
@@ -58,7 +59,7 @@ https://www.d2l.com/newsroom/d2l-completes-initial-public-offering/ accessed on 
 
 https://www.theguardian.com/small-business-network/2016/may/12/
 
-the-smartphone-app-revolutionising-foreign-currency-exchange accessed on 10/12/2026
+Meyer, H. (2016, May 12). The smartphone app revolutionising foreign currency exchange. *The Guardian*. Available on https://www.theguardian.com/small-business-network/2016/may/12/the-smartphone-app-revolutionising-foreign-currency-exchange and accessed on 10/12/2026
 
 https://www.revolut.com/en-DK/legal/privacy/ accessed on 10/12/2026
 
